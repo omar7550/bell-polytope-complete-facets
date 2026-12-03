@@ -1,0 +1,22 @@
+{
+  "scenario": [
+    4,
+    3,
+    3,
+    2
+  ],
+  "dimension_D": 35,
+  "n_vertices": 648,
+  "group_order": 1492992,
+  "complete": false,
+  "diagnostic": {
+    "status": "timeout_ns_cone_adm",
+    "denom": 1,
+    "active_pos": 60,
+    "dim_D": 35,
+    "stab": 2304,
+    "orbits_discovered": 1,
+    "orbits_expanded": 0,
+    "elapsed_sec_int": 180
+  }
+}

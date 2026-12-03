@@ -1,0 +1,1087 @@
+{
+  "scenario": [
+    2,
+    2,
+    3,
+    4
+  ],
+  "dimension_D": 34,
+  "n_vertices": 144,
+  "group_order": 82944,
+  "complete": true,
+  "n_classes": 9,
+  "total_facets": 19128,
+  "ns_total_vertices": 9648,
+  "ns_orbits": [
+    {
+      "denom": 1,
+      "active_pos": 44,
+      "stab": 576,
+      "orbit": 144,
+      "edges_certified": 2146,
+      "p_num": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "denom": 2,
+      "active_pos": 40,
+      "stab": 32,
+      "orbit": 2592,
+      "edges_certified": 212,
+      "p_num": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "denom": 3,
+      "active_pos": 36,
+      "stab": 12,
+      "orbit": 6912,
+      "edges_certified": 42,
+      "p_num": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "ns_violation_witnesses": [
+    {
+      "ns_denom": 2,
+      "ns_p_num": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "facet_c": [
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "facet_b": 0,
+      "violation_num": 1,
+      "violation_den": 2
+    },
+    {
+      "ns_denom": 3,
+      "ns_p_num": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "facet_c": [
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "facet_b": 0,
+      "violation_num": 2,
+      "violation_den": 3
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "family": "positivity",
+      "effective_outcomes": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "c": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "b": 0,
+      "n_sat": 132,
+      "excess": 98,
+      "affine_rank": 33,
+      "stab": 1728,
+      "orbit": 48,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "depth0_ns_bypass"
+      },
+      "two_qubit_qs2_violation": null
+    },
+    {
+      "id": 2,
+      "family": "CHSH",
+      "effective_outcomes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "c": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "b": 0,
+      "n_sat": 84,
+      "excess": 50,
+      "affine_rank": 33,
+      "stab": 192,
+      "orbit": 432,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 733,
+        "peak_rays": 1140,
+        "n_adj_classes": 7
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "-1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "family": "CHSH",
+      "effective_outcomes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "c": [
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "b": 0,
+      "n_sat": 84,
+      "excess": 50,
+      "affine_rank": 33,
+      "stab": 144,
+      "orbit": 576,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 614,
+        "peak_rays": 797,
+        "n_adj_classes": 9
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "-1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "family": "CHSH",
+      "effective_outcomes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "c": [
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "b": 0,
+      "n_sat": 72,
+      "excess": 38,
+      "affine_rank": 33,
+      "stab": 128,
+      "orbit": 648,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 220,
+        "peak_rays": 250,
+        "n_adj_classes": 8
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "-1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "family": "CHSH",
+      "effective_outcomes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "c": [
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "b": 0,
+      "n_sat": 72,
+      "excess": 38,
+      "affine_rank": 33,
+      "stab": 96,
+      "orbit": 864,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 197,
+        "peak_rays": 208,
+        "n_adj_classes": 9
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "-1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "family": "CHSH",
+      "effective_outcomes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "c": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "b": 1,
+      "n_sat": 60,
+      "excess": 26,
+      "affine_rank": 33,
+      "stab": 192,
+      "orbit": 432,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 53,
+        "peak_rays": 53,
+        "n_adj_classes": 5
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "family": "CHSH",
+      "effective_outcomes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "c": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "b": 1,
+      "n_sat": 60,
+      "excess": 26,
+      "affine_rank": 33,
+      "stab": 144,
+      "orbit": 576,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 54,
+        "peak_rays": 54,
+        "n_adj_classes": 5
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "family": "I_2233",
+      "effective_outcomes": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "c": [
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "b": 0,
+      "n_sat": 54,
+      "excess": 20,
+      "affine_rank": 33,
+      "stab": 16,
+      "orbit": 5184,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 72,
+        "peak_rays": 72,
+        "n_adj_classes": 6
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "-1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "family": "I_2233",
+      "effective_outcomes": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "c": [
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "b": 0,
+      "n_sat": 53,
+      "excess": 19,
+      "affine_rank": 33,
+      "stab": 8,
+      "orbit": 10368,
+      "max_coef": 1,
+      "proof_info": {
+        "method": "direct_dd_d1",
+        "n_ridges": 64,
+        "peak_rays": 64,
+        "n_adj_classes": 7
+      },
+      "two_qubit_qs2_violation": {
+        "violated": true,
+        "quantum_value_a": "-1/2",
+        "quantum_value_b_sqrt2": "1/2",
+        "violation_a": "-1/2",
+        "violation_b_sqrt2": "1/2",
+        "alice_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "bob_outcomes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}
