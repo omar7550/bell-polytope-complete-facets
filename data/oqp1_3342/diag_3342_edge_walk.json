@@ -1,0 +1,57 @@
+{
+  "scenario": [
+    3,
+    3,
+    4,
+    2
+  ],
+  "dimension_D": 39,
+  "n_vertices": 512,
+  "group_order": 3981312,
+  "complete": false,
+  "ns_total_vertices": 10548224,
+  "ns_orbits_count": 19,
+  "classes_discovered": 4,
+  "classes_expanded": 0,
+  "queue_remaining": 3,
+  "facets_discovered": 13320,
+  "aborted_reason": "Deadline exceeded inside expand_polytope_adm_mod_H queue [class |V|=256, |G_f|=3456, orbit=1152, in-class 589.3s]",
+  "bypass_stack_at_stop": [
+    {
+      "depth": 1,
+      "n_vertices": 256,
+      "dimension": 38,
+      "group_order": 3456,
+      "stage": "ridges",
+      "outer_orbits_found": 1174,
+      "outer_orbits_expanded": 1174,
+      "cone_fallbacks": 4,
+      "ridge_orbits_known": 1,
+      "ridge_orbits_expanded": 0,
+      "elapsed_sec_int": 583
+    },
+    {
+      "depth": 2,
+      "n_vertices": 208,
+      "dimension": 37,
+      "group_order": 432,
+      "stage": "outer_vertices",
+      "outer_orbits_found": 3569,
+      "outer_orbits_expanded": 247,
+      "cone_fallbacks": 7,
+      "ridge_orbits_known": 0,
+      "ridge_orbits_expanded": 0,
+      "elapsed_sec_int": 398
+    }
+  ],
+  "class_methods_so_far": {},
+  "engine_counters": {
+    "adm_direct_dd_calls": 50825,
+    "adm_orbits_treated": 45694,
+    "adm_recursive_calls": 12,
+    "balinski_orbits_not_expanded": 192,
+    "balinski_stops": 12,
+    "face_cone_fallbacks": 11
+  },
+  "wall_sec_int": 600
+}

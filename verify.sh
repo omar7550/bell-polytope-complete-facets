@@ -29,10 +29,11 @@ echo "All 4 C11+GMP kernels compiled cleanly with zero warnings."
 echo "[3/5] Checking deterministic note reproduction (--check)..."
 nice -n 15 uv run --python 3.12 python scripts/oqp1_2244_write_note.py --check
 nice -n 15 uv run --python 3.12 python scripts/oqp1_bell_phase2_write_note.py --check
+nice -n 15 uv run --python 3.12 python scripts/oqp1_3342_write_note.py --check
 
 echo "[4/5] Running exact verification, tamper, UBSan, and hygiene pytest suite..."
 nice -n 15 uv run --python 3.12 pytest -v -W error \
-    tests/test_oqp1_2244.py tests/test_oqp1_bell_phase2.py
+    tests/test_oqp1_2244.py tests/test_oqp1_bell_phase2.py tests/test_oqp1_3342.py
 
 echo "[5/5] Running live zero-float end-to-end replays on (2,2,2,2), (2,2,3,3), (2,2,3,4), (2,3,3,2), (2,3,4,2)..."
 nice -n 15 uv run --python 3.12 python - <<'PY'

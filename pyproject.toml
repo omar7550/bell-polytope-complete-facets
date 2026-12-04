@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bell-polytope-complete-facets"
-version = "1.0.0"
-description = "Exact complete facet classifications and Q(sqrt(2)) quantum violation certificates for the (2,2,4,4), (2,3,4,2), and (2,4,4,2) local Bell polytopes"
+version = "1.1.0"
+description = "Exact complete facet classifications and Q(sqrt(2)) quantum violation certificates for the (2,2,4,4), (2,3,4,2), (2,4,4,2), and (3,3,4,2) local Bell polytopes"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.12,<3.14"
