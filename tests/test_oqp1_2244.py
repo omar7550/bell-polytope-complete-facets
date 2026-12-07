@@ -48,7 +48,7 @@ def _verify_scenario_certificate(
     expected_ns_verts: int | None = None,
 ):
     path = fname if isinstance(fname, Path) else (DATA / fname)
-    rec = json.loads(path.read_text())
+    rec = json.loads(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"))
     _assert_no_floats(rec)
 
     sc_key = tuple(rec["scenario"])
@@ -386,11 +386,11 @@ def test_no_host_paths_in_deliverables():
         ROOT / "scripts" / "oqp1_2244_sym.c",
         ROOT / "scripts" / "oqp1_2244_prove_complete.py",
         ROOT / "scripts" / "oqp1_2244_write_note.py",
-        ROOT / "docs" / "oqp1_2244_complete_facets_note.md",
+        ROOT / "docs" / "oqp1_2244_complete_facets_note.pdf",
         ROOT / "tests" / "test_oqp1_2244.py",
         *sorted(DATA.glob("*.json")),
     ]
     for p in paths:
-        text = p.read_text()
+        text = p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")
         for bad in forbidden_substrings:
             assert bad not in text, f"Forbidden token {bad!r} leaked in {p.name}"

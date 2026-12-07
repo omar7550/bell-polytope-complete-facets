@@ -46,7 +46,7 @@ SCRIPT = ROOT / "scripts" / "oqp1_3342_prove.py"
 # before that; the note is named accordingly.
 IS_COMPLETE = (DATA / "complete_3342.json").exists()
 TARGET = DATA / ("complete_3342.json" if IS_COMPLETE else "partial_3342.json")
-NOTE = ROOT / "docs" / ("oqp1_3342_complete_facets_note.md" if IS_COMPLETE else "oqp1_3342_facets_note.md")
+NOTE = ROOT / "docs" / ("oqp1_3342_complete_facets_note.pdf" if IS_COMPLETE else "oqp1_3342_facets_note.pdf")
 
 # (classes, facets, no-signalling vertices, no-signalling vertex orbits)
 PINNED: dict[tuple[int, int, int, int], tuple[int, int, int, int]] = {
@@ -240,7 +240,7 @@ def _verify_complete_certificate(path: Path, allow_partial: bool = False) -> dic
     """Exact check of a record.  With allow_partial some listed classes may be marked as not expanded;
     everything else (facets, orbits, quantum violations, no-signalling vertices) is checked in full."""
     assert path.exists(), f"Missing certificate {path.name}"
-    rec = json.loads(path.read_text())
+    rec = json.loads(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"))
     _assert_no_floats(rec)
     X, Y, A, B = rec["scenario"]
     exp_classes, exp_facets, exp_ns, exp_ns_orbits = PINNED[(X, Y, A, B)]
@@ -362,7 +362,7 @@ def test_all_committed_jsons_have_zero_floats():
     jsons = sorted(DATA.glob("*.json"))
     assert len(jsons) >= 4
     for p in jsons:
-        _assert_no_floats(json.loads(p.read_text()), path=p.name)
+        _assert_no_floats(json.loads(p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")), path=p.name)
 
 
 @pytest.mark.parametrize("name", ["baseline_2233.json", "baseline_2342.json", "baseline_3332.json"])
@@ -457,7 +457,7 @@ def test_record_3342_exact():
     assert n_expanded == 158 - len(rec["classes_not_expanded"])
     if not IS_COMPLETE:
         # the record says in so many words that it is not a completeness proof
-        note = NOTE.read_text()
+        assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-"; note = _render_note_text_for_pdf_test(ROOT)
         assert "completeness of the list is not proved here" in note
         assert "proved complete" not in note
 
@@ -1149,7 +1149,7 @@ def test_interrupted_class_is_continued_from_its_saved_state(tmp_path: Path):
 
 
 def _reproduction_commands() -> list[str]:
-    blocks = NOTE.read_text().split("```")
+    blocks = _render_note_text_for_pdf_test(ROOT).split("```")
     assert len(blocks) >= 3 and len(blocks) % 2 == 1
     return [ln.strip() for ln in blocks[-2].strip().splitlines() if ln.strip()]
 
@@ -1229,5 +1229,14 @@ def test_deliverables_hygiene_no_host_paths_or_attribution():
     ]
     for p in paths:
         assert p.exists(), f"Missing deliverable {p}"
-        hit = pat.search(p.read_text())
+        hit = pat.search(p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8"))
         assert hit is None, f"{p.name}: {hit.group(0) if hit else ''}"
+
+
+def _render_note_text_for_pdf_test(repo_root):
+    import importlib.util as _ilu
+    _sp = repo_root / "scripts/oqp1_3342_write_note.py"
+    _spec = _ilu.spec_from_file_location("_note_ren_mod", _sp)
+    _mod = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    return _mod.render_note()

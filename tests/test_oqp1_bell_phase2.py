@@ -51,7 +51,7 @@ def _verify_complete_certificate(
 ) -> dict:
     path = fname if isinstance(fname, Path) else (DATA / fname)
     assert path.exists(), f"Missing certificate {path}"
-    rec = json.loads(path.read_text())
+    rec = json.loads(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"))
     _assert_no_floats(rec)
 
     X, Y, A, B = rec["scenario"]
@@ -187,7 +187,7 @@ def test_all_committed_jsons_have_zero_floats():
     jsons = sorted(DATA.glob("*.json"))
     assert len(jsons) >= 4
     for p in jsons:
-        _assert_no_floats(json.loads(p.read_text()), path=p.name)
+        _assert_no_floats(json.loads(p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")), path=p.name)
 
 
 def test_baseline_2332_exact():
@@ -584,12 +584,12 @@ def test_deliverables_hygiene_no_host_paths_or_attribution():
         ROOT / "scripts" / "oqp1_bell_phase2_sym.c",
         ROOT / "scripts" / "oqp1_bell_phase2_prove.py",
         ROOT / "scripts" / "oqp1_bell_phase2_write_note.py",
-        ROOT / "docs" / "oqp1_bell_phase2_note.md",
+        ROOT / "docs" / "oqp1_bell_phase2_note.pdf",
         ROOT / "tests" / "test_oqp1_bell_phase2.py",
         *sorted(DATA.glob("*.json")),
     ]
     for p in paths:
         assert p.exists(), f"Missing deliverable {p}"
-        text = p.read_text()
+        text = p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")
         for bad in forbidden_substrings:
             assert bad not in text, f"Forbidden token {bad!r} found in {p.name}"

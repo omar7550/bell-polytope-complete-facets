@@ -38,7 +38,7 @@ Across all four completely classified scenarios, every non-trivial tight facet c
    - *(e) Container-facet intersection rule:* reads the facets of a face $\Phi$ directly as the inclusion-maximal intersections $\Phi \cap R_i$ with the known ridges of an already-expanded container facet.
 3. **Exact Arithmetic & Cross-Checks End-to-End:** All committed JSON certificates contain **zero floating-point numbers**. Facet primitivity, validity on all `A^X B^Y` deterministic vertices, affine rank `D - 1` over $\mathbb{Q}$, symmetry canonicalization and stabilizer/orbit arithmetic under $G(X,Y,A,B)$, non-signalling extreme-vertex rank $D$ and strict separation witnesses, double-counted ridge and edge handshake identities $|O_i| n_{ij} = |O_j| n_{ji}$ (plus direct intersection verification of the 6 largest classes of `L(3,3,4,2)`), and two-qubit projective POVM violations over $\mathbb{Q}(\sqrt{2})$ (including exact `LDL^T` positive-semidefiniteness checks) are verified purely in integer/rational/quadratic-field arithmetic.
 4. **Hardened C11 + GMP Double Description & Symmetry Kernels:** Exact arbitrary-precision Double Description (`scripts/oqp1_2244_dd.c`, `scripts/oqp1_bell_phase2_dd.c`) and exact symmetry canonicalizers (`scripts/oqp1_2244_sym.c`, `scripts/oqp1_bell_phase2_sym.c`) compile cleanly with `-std=c11 -O3 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all` and include unit-tested overflow guards and OpenMP atomic abort handling.
-5. **Provenance Disclosure for `data/oqp1_3342/complete_3342.json`:** As documented in `docs/oqp1_3342_complete_facets_note.md`, the multi-worker run that produced `data/oqp1_3342/complete_3342.json` was stopped and resumed across per-class/per-ridge checkpoints while the prover was being improved, and part of that run used shorter sub-face double-description time limits (`--sub-dd-time 10 --sub-dd-skip 132 --d2-dd-time 30`). Those parameters control only which exact enumeration path is tried first and change running time only; every inequality, ridge count, symmetry orbit, NS vertex, and $\mathbb{Q}(\sqrt{2})$ quantum witness in the resulting certificate is independently verified in exact arithmetic.
+5. **Provenance Disclosure for `data/oqp1_3342/complete_3342.json`:** As documented in `docs/oqp1_3342_complete_facets_note.pdf`, the multi-worker run that produced `data/oqp1_3342/complete_3342.json` was stopped and resumed across per-class/per-ridge checkpoints while the prover was being improved, and part of that run used shorter sub-face double-description time limits (`--sub-dd-time 10 --sub-dd-skip 132 --d2-dd-time 30`). Those parameters control only which exact enumeration path is tried first and change running time only; every inequality, ridge count, symmetry orbit, NS vertex, and $\mathbb{Q}(\sqrt{2})$ quantum witness in the resulting certificate is independently verified in exact arithmetic.
 
 ## Quick Verification (`./verify.sh`)
 
@@ -52,7 +52,7 @@ Across all four completely classified scenarios, every non-trivial tight facet c
 `./verify.sh` runs five checks end-to-end without modifying any tracked file:
 1. Verifies `sha256sum -c CHECKSUMS` across every tracked repository file.
 2. Compiles all 4 C11 + GMP kernels cleanly with `-std=c11 -O3 -Wall -Wextra -fopenmp -shared -fPIC -fsanitize=undefined -fno-sanitize-recover=all`.
-3. Checks deterministic note reproduction (`--check`) for `docs/oqp1_2244_complete_facets_note.md`, `docs/oqp1_bell_phase2_note.md`, and `docs/oqp1_3342_complete_facets_note.md`.
+3. Checks deterministic note reproduction (`--check`) for `docs/oqp1_2244_complete_facets_note.pdf`, `docs/oqp1_bell_phase2_note.pdf`, and `docs/oqp1_3342_complete_facets_note.pdf`.
 4. Runs all 58 exact verification, tamper-rejection, UBSan C kernel, overflow-fallback, live `NS(3,3,4,2)`/baseline replay, and hygiene tests via `pytest -v -W error` across `tests/test_oqp1_2244.py`, `tests/test_oqp1_bell_phase2.py`, and `tests/test_oqp1_3342.py`.
 5. Executes live zero-float end-to-end completeness replays on `(2,2,2,2)`, `(2,2,3,3)`, `(2,2,3,4)`, `(2,3,3,2)`, and `(2,3,4,2)`, verifying exact class, facet, NS vertex, and quantum violation counts from scratch.
 
@@ -87,7 +87,7 @@ uv run --python 3.12 python -W error scripts/oqp1_3342_prove.py --scenarios 3342
 uv run --python 3.12 python -W error scripts/oqp1_3342_prove.py --scenarios 3342 --merge-workers 3 --checkpoint-dir replay_oqp1_3342/checkpoints --out-dir replay_oqp1_3342 --compare-with data/oqp1_3342
 ```
 
-See `docs/oqp1_3342_complete_facets_note.md` for the full reproduction block including the forced-bypass cross-checks (`crosscheck_2233.json`, `crosscheck_2342.json`) and stopped edge-walk diagnostic (`diag_3342_edge_walk.json`).
+See `docs/oqp1_3342_complete_facets_note.pdf` for the full reproduction block including the forced-bypass cross-checks (`crosscheck_2233.json`, `crosscheck_2342.json`) and stopped edge-walk diagnostic (`diag_3342_edge_walk.json`).
 
 ## Repository Layout
 
@@ -122,9 +122,9 @@ See `docs/oqp1_3342_complete_facets_note.md` for the full reproduction block inc
 │       ├── crosscheck_2342.json
 │       └── diag_3342_edge_walk.json
 ├── docs/
-│   ├── oqp1_2244_complete_facets_note.md    # Deterministically rendered note for (2,2,4,4)
-│   ├── oqp1_bell_phase2_note.md             # Deterministically rendered note for (2,3,4,2) & (2,4,4,2)
-│   └── oqp1_3342_complete_facets_note.md    # Deterministically rendered note for (3,3,4,2)
+│   ├── oqp1_2244_complete_facets_note.pdf    # Deterministically rendered note for (2,2,4,4)
+│   ├── oqp1_bell_phase2_note.pdf             # Deterministically rendered note for (2,3,4,2) & (2,4,4,2)
+│   └── oqp1_3342_complete_facets_note.pdf    # Deterministically rendered note for (3,3,4,2)
 ├── scripts/
 │   ├── oqp1_2244_dd.c                       # Exact C11+GMP Double Description kernel for (2,2,A,B)
 │   ├── oqp1_2244_sym.c                      # Exact symmetry canonicalizer for (2,2,A,B)
